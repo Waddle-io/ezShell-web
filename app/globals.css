@@ -2336,3 +2336,5 @@ nav a:hover {
     animation-iteration-count: 1 !important;
   }
 }
+@import 'fumadocs-ui/css/neutral.css';
+@import 'fumadocs-ui/css/preset.css';
